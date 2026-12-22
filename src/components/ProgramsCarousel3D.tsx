@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Mail } from "lucide-react";
+import { Instagram, Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
   Dialog,
@@ -37,6 +37,7 @@ const DEFAULT_CENTER_ID = "klest";
 
 const SURROUND_SLOTS = [
   { key: "topLeft", angle: -135 },
+  { key: "top", angle: -90 },
   { key: "topRight", angle: -45 },
   { key: "bottomRight", angle: 45 },
   { key: "bottom", angle: 108 },
@@ -45,7 +46,8 @@ const SURROUND_SLOTS = [
 
 const SLOT_PREFERENCE: Record<string, (typeof SURROUND_SLOTS)[number]["key"]> = {
   guri: "topLeft",
-  erijon: "topRight",
+  erijon: "top",
+  jon: "topRight",
   laura: "bottomLeft",
   albina: "bottomRight",
   viola: "bottom",
@@ -65,6 +67,7 @@ const getIdleTeamLayout = (viewportWidth: number, count: number): TeamCardLayout
     { x: clampNumber(82, 14 * vw, 180), y: 0, fanY: 13, fanZ: 3, scale: 0.98, opacity: 0.76, zIndex: 3 },
     { x: clampNumber(150, 25 * vw, 320), y: 0, fanY: 21, fanZ: 6, scale: 0.94, opacity: 0.62, zIndex: 2 },
     { x: clampNumber(215, 36 * vw, 450), y: 0, fanY: 28, fanZ: 8, scale: 0.9, opacity: 0.5, zIndex: 1 },
+    { x: clampNumber(280, 42 * vw, 540), y: 0, fanY: 34, fanZ: 10, scale: 0.86, opacity: 0.42, zIndex: 1 },
   ];
 
   return idle.slice(0, count);
@@ -199,6 +202,19 @@ const ProgramsCarousel3D = () => {
         {
           href: "mailto:klestdrancolli@gmai.com",
           label: language === "en" ? "Email Klest" : "Dërgo email Klestit",
+        },
+      ],
+    },
+    {
+      id: "jon",
+      name: t("jon"),
+      role: t("jonTitleAbout"),
+      image: "/team-jon-gashi.png",
+      bio: t("jonDescAbout"),
+      links: [
+        {
+          href: "https://www.instagram.com/jongashii_/",
+          label: language === "en" ? "Instagram" : "Instagram",
         },
       ],
     },
@@ -403,7 +419,8 @@ const ProgramsCarousel3D = () => {
     }
 
     if (!centerIdRef.current) {
-      enterOrbit();
+      centerIdRef.current = memberId;
+      setActiveMember(memberId);
       if (memberId === DEFAULT_CENTER_ID) setOpenMember(memberId);
       return;
     }
@@ -733,26 +750,6 @@ const ProgramsCarousel3D = () => {
           transform: translateZ(30px);
         }
 
-        .mad-team-tag {
-          position: absolute;
-          top: clamp(14px, 2vw, 22px);
-          right: clamp(14px, 2vw, 22px);
-          padding: 7px 11px;
-          border: 1px solid rgba(255, 255, 255, 0.18);
-          border-radius: 999px;
-          background: rgba(24, 24, 24, 0.68);
-          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
-          backdrop-filter: blur(12px);
-          color: var(--mad-team-fg);
-          font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-          font-size: 11px;
-          font-weight: 500;
-          letter-spacing: 0.08em;
-          text-transform: uppercase;
-          pointer-events: none;
-          transform: translateZ(32px);
-        }
-
         .mad-team-name {
           margin: 0 0 7px;
           color: var(--mad-team-fg);
@@ -1013,9 +1010,6 @@ const ProgramsCarousel3D = () => {
                       decoding="async"
                       draggable={false}
                     />
-                    <span className="mad-team-tag">
-                      {language === "en" ? "Team" : "Ekipa"}
-                    </span>
                     <span className="mad-team-overlay">
                       <span className="mad-team-name">{member.name}</span>
                       <span className="mad-team-role">{member.role}</span>
@@ -1023,7 +1017,7 @@ const ProgramsCarousel3D = () => {
                   </button>
                 </div>
 
-                <DialogContent className="max-h-[calc(100svh_-_1.75rem)] w-[calc(100%_-_1.75rem)] max-w-[880px] gap-0 overflow-y-auto border-white/15 bg-[#242424] p-0 text-white shadow-[0_40px_120px_rgba(0,0,0,0.82)] sm:rounded-3xl">
+                <DialogContent className="max-h-[calc(100svh_-_1.75rem)] w-[calc(100%_-_1.75rem)] max-w-[880px] gap-0 overflow-y-auto border-0 rounded-none bg-transparent p-0 text-white shadow-none">
                   <div className="grid min-h-0 md:min-h-[540px] md:grid-cols-[minmax(260px,0.86fr)_minmax(320px,1.14fr)]">
                     <div className="relative min-h-[250px] overflow-hidden bg-black sm:min-h-[320px] md:min-h-full">
                       <img
@@ -1035,9 +1029,6 @@ const ProgramsCarousel3D = () => {
 
                     <div className="flex flex-col justify-center px-6 py-9 sm:px-10 md:px-14">
                       <DialogHeader>
-                        <span className="mb-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-white/55">
-                          {language === "en" ? "Team biography" : "Biografia e ekipit"}
-                        </span>
                         <DialogTitle className="text-[clamp(2.125rem,5vw,3.25rem)] font-semibold leading-none tracking-[-0.03em] text-white">
                           {member.name}
                         </DialogTitle>
@@ -1046,7 +1037,7 @@ const ProgramsCarousel3D = () => {
                         </DialogDescription>
                       </DialogHeader>
 
-                      <p className="mt-7 border-t border-white/10 pt-6 text-[15px] leading-[1.65] text-white/75">
+                      <p className="mt-7 whitespace-pre-line border-t border-white/10 pt-6 text-[15px] leading-[1.65] text-white/75">
                         {member.bio}
                       </p>
 
@@ -1059,7 +1050,9 @@ const ProgramsCarousel3D = () => {
                             rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
                             className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/20 bg-transparent px-[18px] text-[13px] font-semibold tracking-[0.02em] text-white transition hover:border-white/40 hover:bg-white/[0.08] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                           >
-                            <Mail aria-hidden="true" className="h-4 w-4" />
+                            {link.href.startsWith("mailto:")
+                              ? <Mail aria-hidden="true" className="h-4 w-4" />
+                              : <Instagram aria-hidden="true" className="h-4 w-4" />}
                             {link.label}
                           </a>
                         ))}

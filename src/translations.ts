@@ -47,6 +47,8 @@ export const translations = {
     guriDesc: "Guri Gacaferi is the Finance Administrator and Fundraiser at MADVERSE, managing financial operations and developing support that drives sustainable growth.",
     laura: "Laura Laiq",
     lauraDesc: "Laura Laiq is the Communication and Project Coordinator at MADVERSE, supporting clear communication and coordinating projects from planning through delivery.",
+    jon: "Jon Gashi",
+    jonDesc: "Jon Gashi is MADVERSE's Director of Culture & Arts, creating bold visual storytelling through illustration and manga.",
     erion: "Erijon Gashi",
     erionDesc: "Erijon Gashi is the Research Lead at MADVERSE, exploring future technologies and identifying new opportunities to advance the organization.",
     
@@ -57,6 +59,8 @@ export const translations = {
     guriDescAbout: "Guri Gacaferi is MADVERSE's Finance Administrator and Fundraiser. He manages financial operations, budgeting, and resource planning while building relationships with supporters and developing fundraising opportunities that help the organization grow sustainably and deliver lasting community impact.",
     lauraTitleAbout: "Communication & Project Coordinator",
     lauraDescAbout: "Laura Laiq is MADVERSE's Communication and Project Coordinator. She supports clear communication across the organization and coordinates projects from planning through delivery, helping teams stay aligned and initiatives move forward effectively.",
+    jonTitleAbout: "Director of Culture & Arts",
+    jonDescAbout: "Jon Gashi is a visual artist, manga artist, and illustrator based in Peja, Kosovo, whose work blends action and dynamic storytelling with slice of life elements. Using ink, digital mixed media, and heavy brushwork, he builds high contrast worlds where resilient characters navigate fractured environments and corrupt systems. Inspired early by 90s shonen anime and manga, video games, and history, he has developed a distinct visual language defined by sharp kinetic energy and intricate mechanical detail.\n\nJon placed in the top 10 finalists at the July 2026 MangaPlus Creators awards.",
     erionTitleAbout: "Head of Research & Innovation",
     erionDescAbout: "Erijon Gashi is the Head of Research and Innovation at MADVERSE, responsible for exploring emerging technologies and future trends. He identifies strategic opportunities that support the advancement of projects and the overall vision of the organization, helping MADVERSE remain adaptive and forward-thinking within a dynamic cultural and technological landscape.",
     
@@ -347,6 +351,8 @@ export const translations = {
     guriDesc: "Guri Gacaferi osht Administratori i Financave dhe Mbledhës i Fondeve në MADVERSE, përgjegjës për menaxhimin e financave dhe zhvillimin e mbështetjes për rritje të qëndrueshme.",
     laura: "Laura Laiq",
     lauraDesc: "Laura Laiq osht Koordinatorja e Komunikimit dhe Projekteve në MADVERSE, duke mbështetur komunikimin e qartë dhe koordinimin e projekteve nga planifikimi deri te realizimi.",
+    jon: "Jon Gashi",
+    jonDesc: "Jon Gashi është Drejtor i Kulturës & Arteve në MADVERSE, duke krijuar histori vizuale të guximshme përmes ilustrimit dhe mangës.",
     erion: "Erijon Gashi",
     erionDesc: "Erijon Gashi osht kërkues në MADVERSE, tu eksploru teknologji t'ardhshme edhe tu gjet mundësi t'reja për zhvillimin e organizatës.",
     
@@ -357,6 +363,8 @@ export const translations = {
     guriDescAbout: "Guri Gacaferi osht Administratori i Financave dhe Mbledhës i Fondeve në MADVERSE. Ai menaxhon operacionet financiare, buxhetimin dhe planifikimin e burimeve, ndërsa ndërton marrëdhënie me mbështetës dhe zhvillon mundësi financimi që e ndihmojnë organizatën me u rrit në mënyrë të qëndrueshme dhe me kriju ndikim afatgjatë në komunitet.",
     lauraTitleAbout: "Koordinatore e Komunikimit & Projekteve",
     lauraDescAbout: "Laura Laiq osht Koordinatorja e Komunikimit dhe Projekteve në MADVERSE. Ajo mbështet komunikimin e qartë në organizatë dhe koordinon projektet nga planifikimi deri te realizimi, duke i ndihmu ekipet me qëndru të harmonizuara dhe iniciativat me ecë përpara në mënyrë efektive.",
+    jonTitleAbout: "Drejtor i Kulturës & Arteve",
+    jonDescAbout: "Jon Gashi është një artist vizual, artist manga dhe ilustrator nga Peja, Kosovë, puna e të cilit kombinon aksionin dhe tregimin dinamik me elemente të jetës së përditshme. Duke përdorur bojë, media të përziera dixitale dhe punë intensive me furçë, ai ndërton botë me kontrast të lartë ku personazhe të qëndrueshme navigojnë në mjedise të thyera dhe sisteme të korruptuara. I frymëzuar që herët nga anime dhe manga shonen të viteve '90, lojërat video dhe historia, ai ka zhvilluar një gjuhë vizuale të veçantë, të përcaktuar nga energji kinetike dhe detaje mekanike të hollësishme.\n\nJon u rendit në 10 finalistët më të mirë të çmimeve MangaPlus Creators për korrikun 2026.",
     erionTitleAbout: "Udhëheqës i Kërkimit & Inovacionit",
     erionDescAbout: "Erijon Gashi osht udhëheqës i Kërkimit edhe Inovacionit në MADVERSE. Ai merret me eksplorimin e teknologjive t'reja edhe trendeve t'ardhshme, duke identifiku mundësi strategjike që e ndihmojnë avancimin e projekteve edhe vizionit të organizatës, si dhe përshtatjen e MADVERSE në një mjedis kulturor edhe teknologjik dinamik.",
     

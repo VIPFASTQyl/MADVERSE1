@@ -8,7 +8,6 @@ import { useLanguage } from "../contexts/LanguageContext";
 const tabs = [
   { id: "tab1", label: "Klest Drançolli", description: "Age: 20 | Klest is the Founder of madverse, leading our vision and driving innovation across all operations.", buttonLabel: "About", buttonLink: "/about" },
   { id: "tab2", label: "Guri Gacaferi", description: "Age: 21 | Guri is the Finance Administrator of madverse, managing our financial operations and ensuring sustainable growth.", buttonLabel: "About", buttonLink: "/about" },
-  { id: "tab3", label: "Erion Gashi", description: "Age: 20 | Erion is our Researcher, exploring emerging technologies and discovering new opportunities to push madverse forward.", buttonLabel: "About", buttonLink: "/about" },
   { id: "tab4", label: "Join Madverse", description: "If you have the skills and passion to join and contribute, feel free to sign up and be part of our growing team!", buttonLabel: "Join us!", buttonLink: "/contact" },
   { id: "tab5", label: "Join Madverse", description: "If you have the skills and passion to join and contribute, feel free to sign up and be part of our growing team!", buttonLabel: "Join us!", buttonLink: "/contact" },
 ];
@@ -20,7 +19,8 @@ const TabsSection = () => {
   const tabs = [
     { id: "tab1", labelKey: "klest", descKey: "klestDesc", buttonLabelKey: "about", buttonLink: "/about" },
     { id: "tab2", labelKey: "guri", descKey: "guriDesc", buttonLabelKey: "about", buttonLink: "/about" },
-    { id: "tab3", labelKey: "erion", descKey: "erionDesc", buttonLabelKey: "about", buttonLink: "/about" },
+    { id: "tab3", labelKey: "jon", descKey: "jonDesc", buttonLabelKey: "about", buttonLink: "/about" },
+    { id: "tab6", labelKey: "erion", descKey: "erionDesc", buttonLabelKey: "about", buttonLink: "/about" },
     { id: "tab4", labelKey: "joinMadverse", descKey: "joinDesc", buttonLabelKey: "joinUs", buttonLink: "/contact" },
     { id: "tab5", labelKey: "joinMadverse", descKey: "joinDesc", buttonLabelKey: "joinUs", buttonLink: "/contact" },
   ];
