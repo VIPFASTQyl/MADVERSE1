@@ -28,38 +28,43 @@ const Index = () => {
   const [aboutHomeDesc, setAboutHomeDesc] = useState("");
   const [aboutHomeBadge, setAboutHomeBadge] = useState("");
 
-  const menuItems = [
-    { 
-      text: 'Youth', 
-      link: '/activity/youth', 
-      image: '/Youth.jpg'
-    },
-    { 
-      text: 'Arts', 
-      link: '/activity/arts', 
-      image: '/Arts.jpg'
-    },
-    { 
-      text: 'Sports', 
-      link: '/activity/sports', 
-      image: '/project-1.jpg'
-    },
-    { 
-      text: 'Exhibition', 
-      link: '/activity/exhibition', 
-      image: '/Exhibition.jpg'
-    },
-    { 
-      text: 'Culture', 
-      link: '/activity/culture', 
-      image: '/Coulture.jpg'
-    },
-    { 
-      text: 'Volunteering', 
-      link: '/activity/volunteering', 
-      image: '/volunteering-1.jpeg'
-    }
-  ];
+  const [menuItems] = useState(() => {
+    const pickRandomImage = (images: string[]) =>
+      images[Math.floor(Math.random() * images.length)];
+
+    return [
+      {
+        text: 'Youth',
+        link: '/activity/youth',
+        image: pickRandomImage(['/Youth.jpg', '/youth-mural-green.jpg', '/youth-mural-painting.jpg'])
+      },
+      {
+        text: 'Arts',
+        link: '/activity/arts',
+        image: pickRandomImage(['/Arts.jpg', '/arts-1.jpeg', '/arts-2.jpeg', '/arts-3.jpeg'])
+      },
+      {
+        text: 'Sports',
+        link: '/activity/sports',
+        image: '/project-1.jpg'
+      },
+      {
+        text: 'Exhibition',
+        link: '/activity/exhibition',
+        image: pickRandomImage(['/Exhibition.jpg', '/Exhibition2nd.jpg'])
+      },
+      {
+        text: 'Culture',
+        link: '/activity/culture',
+        image: pickRandomImage(['/Coulture.jpg', '/Kulture.jpg', '/culture-1.jpeg', '/culture-2.jpeg'])
+      },
+      {
+        text: 'Volunteering',
+        link: '/activity/volunteering',
+        image: '/volunteering-1.jpeg'
+      }
+    ];
+  });
 
   useEffect(() => {
     const fetchContent = async () => {
