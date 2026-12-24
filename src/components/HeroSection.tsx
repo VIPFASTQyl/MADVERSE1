@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useLanguage } from "../contexts/LanguageContext";
-import { useIsMobile } from "../hooks/use-mobile";
 import { getContentByLanguage } from "../lib/contentService";
 import TextPressure from "./CircularText";
 import BubbleText from "./BubbleTextComponent";
@@ -17,7 +16,6 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
   const [isVisible, setIsVisible] = useState(false);
   const [is3D, setIs3D] = useState(true); // true = 3D mode (with shadows), false = 2D mode (flat)
   const { t, language } = useLanguage();
-  const isMobile = useIsMobile();
   const navigate = useNavigate();
   const [youthCultureText, setYouthCultureText] = useState("Youth Culture Arts & Sports Organization");
   const [becomePartnerText, setBecomePartnerText] = useState("Become a Partner");
@@ -75,7 +73,7 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
         </div>
 
         {/* Bottom Text */}
-        <div className="relative z-10 w-full flex justify-between items-end px-6 sm:px-12 pb-8 bottom-text-container">
+        <div className="relative z-10 w-full px-6 sm:px-12 bottom-text-container">
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={isVisible ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
@@ -85,7 +83,7 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
           >
             <BubbleText text={youthCultureText} className="inline" />
           </motion.div>
-          
+
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={isVisible ? { opacity: 1, x: 0 } : { opacity: 0, x: 20 }}
