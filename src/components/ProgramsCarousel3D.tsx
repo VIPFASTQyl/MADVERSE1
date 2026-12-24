@@ -234,12 +234,15 @@ const ProgramsCarousel3D = () => {
     {
       id: "viola",
       name: "Viola Shala",
-      role: language === "en" ? "Artist" : "Artiste",
+      role:
+        language === "en"
+          ? "Director of Communication & Social Media Manager"
+          : "Drejtoreshë e Komunikimit dhe Menaxhere e Mediave Sociale",
       image: "/team-viola.png",
       bio:
         language === "en"
-          ? "Viola Shala is an Artist at MADVERSE, contributing her creative perspective and artistic work to the organization's cultural projects and initiatives."
-          : "Viola Shala është Artiste në MADVERSE, duke kontribuar me perspektivën kreative dhe punën e saj artistike në projektet dhe iniciativat kulturore të organizatës.",
+          ? "Viola first helped MADVERSE with its projects, then shared her interest in working in communications and as a social media director."
+          : "Viola fillimisht ndihmoi MADVERSE-in në projekte, më pas shprehu interesin për të punuar në komunikim dhe si drejtoreshë e mediave sociale.",
       links: [
         {
           href: "mailto:violaashalaa15@gmail.com",

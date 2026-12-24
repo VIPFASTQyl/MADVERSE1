@@ -6,7 +6,10 @@ const partners: LogoItem[] = [
   { src: "/partner1.png", alt: "Partner 1" },
   { src: "/partner2.png", alt: "Partner 2" },
   { src: "/partner3.png", alt: "Partner 3" },
-  { src: "/uje-rugove.png", alt: "Ujë Rugove" }
+  { src: "/uje-rugove.png", alt: "Ujë Rugove" },
+  { src: "/komikos-community-white.png", alt: "Komikos Community" },
+  { src: "/storylab-white.png", alt: "Storylab" },
+  { src: "/jub-logo.webp", alt: "JUB" }
 ];
 
 const TrustMarquee = () => {
